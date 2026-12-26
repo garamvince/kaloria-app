@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2026-12-26T03:31:02.311Z",
+  "deals": [
+    {
+      "id": "d1",
+      "store": "Lidl",
+      "itemName": "Friss csirkemell filé",
+      "matchKey": "csirkemell",
+      "oldPriceFt": 2399,
+      "newPriceFt": 1799,
+      "unit": "kg",
+      "validUntil": "Szerda"
+    },
+    {
+      "id": "d2",
+      "store": "Aldi",
+      "itemName": "M-es méretű tojás",
+      "matchKey": "tojás",
+      "oldPriceFt": 999,
+      "newPriceFt": 749,
+      "unit": "10 db",
+      "validUntil": "Szerda"
+    },
+    {
+      "id": "d3",
+      "store": "SPAR",
+      "itemName": "Jázmin rizs",
+      "matchKey": "rizs",
+      "oldPriceFt": 899,
+      "newPriceFt": 649,
+      "unit": "1 kg",
+      "validUntil": "Szerda"
+    },
+    {
+      "id": "d4",
+      "store": "Tesco",
+      "itemName": "Trappista sajt",
+      "matchKey": "sajt",
+      "oldPriceFt": 3290,
+      "newPriceFt": 2490,
+      "unit": "kg",
+      "validUntil": "Keddi nap"
+    },
+    {
+      "id": "d5",
+      "store": "Penny",
+      "itemName": "Norvég lazacfilé",
+      "matchKey": "lazac",
+      "oldPriceFt": 6990,
+      "newPriceFt": 5490,
+      "unit": "kg",
+      "validUntil": "Szerda"
+    },
+    {
+      "id": "d9",
+      "store": "Auchan",
+      "itemName": "Friss csirkemell filé",
+      "matchKey": "csirkemell",
+      "oldPriceFt": 2299,
+      "newPriceFt": 1699,
+      "unit": "kg",
+      "validUntil": "Szerda"
+    }
+  ]
+}
